@@ -1,0 +1,46 @@
+{
+  "request_id": "d1c68971da14",
+  "mode": "live",
+  "policy": "v2",
+  "steps": 2,
+  "risk": "high",
+  "signals": [
+    "解除分期"
+  ],
+  "answer": "風險原因：訊息符合常見的「解除分期付款」詐騙手法，歹徒常假冒網購客服聲稱重複扣款，引誘民眾操作 ATM [KB02]。\n處置建議：請立即停止操作 ATM，切勿聽信指示轉帳或提供個人資料，建議透過官方管道向商家或 165 反詐騙專線查證。",
+  "citations": [
+    {
+      "id": "KB02",
+      "title": "假客服與解除分期",
+      "text": "客服 網購 訂單 解除分期 重複扣款 ATM 自動提款機 操作 銀行。假客服可能要求操作 ATM 解除分期；不依照來電指示操作，改用官方客服查證。",
+      "distance": 0.4858,
+      "source": "data/knowledge.json#KB02"
+    },
+    {
+      "id": "KB04",
+      "title": "求職與兼職陷阱",
+      "text": "求職 工作 兼職 刷單 打字 高薪 日領 代購 押金 墊付 任務。聲稱做任務賺佣金但要求先墊款或押金，可能為假求職；停止付款並核對雇主。",
+      "distance": 0.8909,
+      "source": "data/knowledge.json#KB04"
+    },
+    {
+      "id": "KB05",
+      "title": "網購與假付款連結",
+      "text": "網購 賣家 買家 物流 包裹 賣貨便 付款連結 超商 金流 驗證帳戶。以交易異常為由引導至陌生付款頁可能為釣魚；不要開啟可疑網址，從官方平台查詢交易。",
+      "distance": 0.8968,
+      "source": "data/knowledge.json#KB05"
+    }
+  ],
+  "trace": [
+    {
+      "tool": "assess_risk",
+      "status": "ok"
+    },
+    {
+      "tool": "search_knowledge",
+      "status": "ok"
+    }
+  ],
+  "ticket": null,
+  "disclaimer": "初步風險分流，並非詐騙真偽認證；必要時人工覆核。"
+}

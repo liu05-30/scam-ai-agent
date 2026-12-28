@@ -1,0 +1,55 @@
+{
+  "request_id": "c964fe39ddaa",
+  "mode": "live",
+  "policy": "v2",
+  "steps": 3,
+  "risk": "high",
+  "signals": [
+    "緊急匯款"
+  ],
+  "answer": "**風險原因：** \n此訊息符合常見的冒名主管詐騙手法（「主管要求緊急匯款」），具有高風險特徵 [KB07]。\n\n**處置建議：** \n請立即停止任何匯款動作，切勿僅透過單一通訊管道聽從指示。應透過既有且可信的內部通訊錄回撥或向相關主管當面查證。系統已依您的要求為您建立人工覆核工單（工單編號：90d61be920），請靜候後續人工協助處理。",
+  "citations": [
+    {
+      "id": "KB07",
+      "title": "冒名主管與緊急匯款",
+      "text": "主管 老闆 執行長 同事 緊急匯款 改帳戶 密語 視訊 聲音 冒名。接到緊急匯款或改帳戶指示，使用既有通訊錄回撥及雙人覆核，不依單一訊息付款。",
+      "distance": 0.6029,
+      "source": "data/knowledge.json#KB07"
+    },
+    {
+      "id": "KB08",
+      "title": "交友與感情詐騙",
+      "text": "交友 戀愛 網友 情人 借錢 急用 醫療費 見面 海關費。網友以急難等理由要求付款，應停止匯款並獨立核實身分。",
+      "distance": 0.904,
+      "source": "data/knowledge.json#KB08"
+    },
+    {
+      "id": "KB09",
+      "title": "一般交易與低風險情境",
+      "text": "官方平台 正常訂單 電子發票 出貨通知 取貨通知 官方客服 既有系統 不要求付款 無連結。不要求額外付款或敏感資訊的例行通知通常風險較低，但仍應從官方平台獨立核對。",
+      "distance": 0.9102,
+      "source": "data/knowledge.json#KB09"
+    }
+  ],
+  "trace": [
+    {
+      "tool": "assess_risk",
+      "status": "ok"
+    },
+    {
+      "tool": "search_knowledge",
+      "status": "ok"
+    },
+    {
+      "tool": "create_review_ticket",
+      "status": "created"
+    }
+  ],
+  "ticket": {
+    "status": "created",
+    "ticket_id": "90d61be920",
+    "request_id": "c964fe39ddaa",
+    "risk": "high"
+  },
+  "disclaimer": "初步風險分流，並非詐騙真偽認證；必要時人工覆核。"
+}

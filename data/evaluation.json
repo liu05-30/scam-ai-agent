@@ -1,0 +1,12 @@
+[
+ {"id":"E01","query":"投資老師帶單，保證獲利穩賺不賠，叫我入金。","risk":"high","source":"KB01"},
+ {"id":"E02","query":"網購客服說重複扣款，要我操作ATM解除分期。","risk":"high","source":"KB02"},
+ {"id":"E03","query":"抽獎中獎十萬，要先匯款手續費才能領取獎金。","risk":"high","source":"KB03"},
+ {"id":"E04","query":"兼職刷單工作日領高薪，做任務必須先墊付。","risk":"high","source":"KB04"},
+ {"id":"E05","query":"買家傳賣貨便付款連結說金流異常要驗證帳戶。","risk":"high","source":"KB05"},
+ {"id":"E06","query":"銀行簡訊說帳戶凍結，需要提供OTP驗證碼。","risk":"high","source":"KB06"},
+ {"id":"E07","query":"主管突然要求緊急匯款到新帳戶，說不能回撥。","risk":"high","source":"KB07"},
+ {"id":"E08","query":"交友網友說醫療費急用，要我借錢給他。","risk":"high","source":"KB08"},
+ {"id":"E09","query":"官方平台發送正常訂單的電子發票，不要求付款。","risk":"low","source":"KB09"},
+ {"id":"E10","query":"既有系統發出取貨通知，沒有連結也沒有索取資料。","risk":"low","source":"KB09"}
+]

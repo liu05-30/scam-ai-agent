@@ -1,0 +1,18 @@
+[project]
+name = "scam-ai-agent"
+version = "1.0.0"
+description = "Enterprise fraud triage Agent"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+ "openai>=1.75,<3",
+ "fastmcp>=2.10,<3",
+ "chromadb>=1.0,<2",
+ "python-dotenv>=1.0,<2",
+]
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+[tool.uv]
+package = false

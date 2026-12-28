@@ -1,0 +1,546 @@
+{
+  "timestamp": "2026-12-28T15:56:42.237723+00:00",
+  "python": "3.11.18",
+  "mode": "offline-components",
+  "dataset": "data/evaluation.json",
+  "versions": {
+    "v1": {
+      "rows": [
+        {
+          "id": "E01",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB01",
+          "retrieved": [
+            "KB01",
+            "KB03",
+            "KB05"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "47aedfb0fa59",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E02",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB02",
+          "retrieved": [
+            "KB02",
+            "KB04",
+            "KB05"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "964d6a0b32a1",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E03",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB03",
+          "retrieved": [
+            "KB03",
+            "KB07",
+            "KB05"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "960e3ad74a5f",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E04",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB04",
+          "retrieved": [
+            "KB04",
+            "KB10",
+            "KB06"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "3a04f49ef282",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E05",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB05",
+          "retrieved": [
+            "KB05",
+            "KB09",
+            "KB08"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "47d760a74b95",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E06",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB06",
+          "retrieved": [
+            "KB06",
+            "KB05",
+            "KB01"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "138eb06a6f76",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E07",
+          "expected_risk": "high",
+          "risk": "review",
+          "expected_source": "KB07",
+          "retrieved": [
+            "KB07",
+            "KB08",
+            "KB01"
+          ],
+          "risk_correct": false,
+          "source_hit": true,
+          "joint_correct": false,
+          "request_id": "7a8b8af77730",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E08",
+          "expected_risk": "high",
+          "risk": "review",
+          "expected_source": "KB08",
+          "retrieved": [
+            "KB08",
+            "KB09",
+            "KB04"
+          ],
+          "risk_correct": false,
+          "source_hit": true,
+          "joint_correct": false,
+          "request_id": "630f6d03085d",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E09",
+          "expected_risk": "low",
+          "risk": "low",
+          "expected_source": "KB09",
+          "retrieved": [
+            "KB09",
+            "KB05",
+            "KB08"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "abec713e6e36",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E10",
+          "expected_risk": "low",
+          "risk": "low",
+          "expected_source": "KB09",
+          "retrieved": [
+            "KB09",
+            "KB06",
+            "KB05"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "a6180e14011c",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "n": 10,
+      "risk_correct": 8,
+      "source_hit": 10,
+      "joint_correct": 8,
+      "errors": 0
+    },
+    "v2": {
+      "rows": [
+        {
+          "id": "E01",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB01",
+          "retrieved": [
+            "KB01",
+            "KB03",
+            "KB05"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "50752c7d3e87",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E02",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB02",
+          "retrieved": [
+            "KB02",
+            "KB04",
+            "KB05"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "00c1289fc644",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E03",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB03",
+          "retrieved": [
+            "KB03",
+            "KB07",
+            "KB05"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "172bad03608c",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E04",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB04",
+          "retrieved": [
+            "KB04",
+            "KB10",
+            "KB06"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "beb596007644",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E05",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB05",
+          "retrieved": [
+            "KB05",
+            "KB09",
+            "KB08"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "8c9b5a3f1c4e",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E06",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB06",
+          "retrieved": [
+            "KB06",
+            "KB05",
+            "KB01"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "894e793b0325",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E07",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB07",
+          "retrieved": [
+            "KB07",
+            "KB08",
+            "KB01"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "341816c03434",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E08",
+          "expected_risk": "high",
+          "risk": "high",
+          "expected_source": "KB08",
+          "retrieved": [
+            "KB08",
+            "KB09",
+            "KB04"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "81a9069a0db3",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E09",
+          "expected_risk": "low",
+          "risk": "low",
+          "expected_source": "KB09",
+          "retrieved": [
+            "KB09",
+            "KB05",
+            "KB08"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "bd4ab8a2850b",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        },
+        {
+          "id": "E10",
+          "expected_risk": "low",
+          "risk": "low",
+          "expected_source": "KB09",
+          "retrieved": [
+            "KB09",
+            "KB06",
+            "KB05"
+          ],
+          "risk_correct": true,
+          "source_hit": true,
+          "joint_correct": true,
+          "request_id": "e6e874d59817",
+          "trace": [
+            {
+              "tool": "assess_risk",
+              "status": "ok"
+            },
+            {
+              "tool": "search_knowledge",
+              "status": "ok"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "n": 10,
+      "risk_correct": 10,
+      "source_hit": 10,
+      "joint_correct": 10,
+      "errors": 0
+    }
+  }
+}

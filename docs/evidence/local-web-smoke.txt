@@ -1,0 +1,1 @@
+PASS: Local Python HTTP /health 200; offline /analyze 200 returned KB02, assess_risk and search_knowledge. Not a Docker or real LLM test.
