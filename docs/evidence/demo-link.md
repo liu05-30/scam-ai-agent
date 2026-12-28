@@ -1,3 +1,10 @@
-# 線上發表影片
+# \# 線上發表影片
 
-狀態：尚未錄製。錄製後填入老師可存取的真實連結，並確認權限。
+# 
+
+# \## 企業智慧防詐騙與風險分析 AI Agent 平台
+
+# 
+
+# \[點此觀看期末專案發表影片](https://drive.google.com/file/d/1a9eUCQvt\_4mj3w9pLs0Y1AotdNH3wVAt/view?usp=sharing)
+

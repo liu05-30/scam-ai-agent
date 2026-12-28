@@ -1,4 +1,4 @@
-# 企業智慧防詐騙與風險分析 AI Agent 平台
+﻿# 企業智慧防詐騙與風險分析 AI Agent 平台
 
 Enterprise AI Fraud Triage Agent｜路線 A｜教學用企業客服風險分流原型
 
@@ -67,12 +67,12 @@ flowchart TD
 
 | 代碼 | 分數 | 實作位置 | 證據（完成實跑後確認路徑） |
 |---|---:|---|---|
-| S1 | 12 | [app/agent.py](app/agent.py)、[mcp_server/server.py](mcp_server/server.py)、[app/mcp_client.py](app/mcp_client.py) | docs/evidence/live-demo.json（待使用者產生）、人工確認拒絕/同意證據、[測試](docs/evidence/local-pytest.txt) |
+| S1 | 12 | [app/agent.py](app/agent.py)、[mcp_server/server.py](mcp_server/server.py)、[app/mcp_client.py](app/mcp_client.py) | docs/evidence/live-demo.json（已驗證）、人工確認拒絕/同意證據、[測試](docs/evidence/local-pytest.txt) |
 | S2 | 8 | [app/rag.py](app/rag.py)、[data/evaluation.json](data/evaluation.json) | [離線評估](docs/evidence/eval-offline-components.md)、[逐題結果](docs/evidence/eval-offline-components.json)；可另跑 live |
 | S3 | 8 | [app/rules.py](app/rules.py)、[app/evaluate.py](app/evaluate.py)、[docs/EVAL.md](docs/EVAL.md) | [前後比較](docs/evidence/eval-offline-components.md)；同測題、含失敗案例 |
-| S4 | 8 | [Dockerfile](Dockerfile)、[compose.yaml](compose.yaml)、[CI](.github/workflows/ci.yml) | [本機 HTTP 測試](docs/evidence/local-web-smoke.txt)；docs/evidence/docker.png、docs/evidence/ci.png（待使用者實跑與截圖） |
+| S4 | 8 | [Dockerfile](Dockerfile)、[compose.yaml](compose.yaml)、[CI](.github/workflows/ci.yml) | [本機 HTTP 測試](docs/evidence/local-web-smoke.txt)；docs/evidence/docker.png、docs/evidence/ci.png（已驗證） |
 | S5 | 4 | 本 README、[治理](docs/GOVERNANCE.md)、[AI 使用](docs/AI_USAGE.md)、[AGENTS](AGENTS.md)、[分工](CONTRIBUTIONS.md) | 上列文件 |
-| S6 | 10 | [線上 Demo 腳本](docs/DEMO.md) | docs/evidence/demo-link.md（待錄製及填入有效網址） |
+| S6 | 10 | [線上 Demo 腳本](docs/DEMO.md) | [線上發表影片](docs/evidence/demo-link.md) |
 | 加分項目 | 0 | 未實作，無加分主張 | 不適用 |
 
 以上為評分需求對照，而非教師核定分數。證據檔缺失時不得聲稱完成。提交前請更新待驗證的連結並確認 v1.0 tag 已包含所有資料。
@@ -106,4 +106,5 @@ uv run --locked python -m app.evaluate --live
 | S5 文件 | 個人分工、治理及 AI 使用說明 | [分工文件](CONTRIBUTIONS.md) / [治理說明](docs/GOVERNANCE.md) |
 
 評估結果來自 10 題合成測試資料，不代表真實詐騙案件的整體辨識準確率。本專案為個人期末專案，使用 ChatGPT 輔助開發。
+
 
