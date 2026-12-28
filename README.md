@@ -91,3 +91,19 @@ uv run --locked python -m app.evaluate --live
 ## 5. 提交
 
 完整操作見 [START_HERE.md](START_HERE.md)，包含 GitHub、截圖、v1.0 tag、線上發表。不要提交 .env、runtime 或真實客戶資料。此專案不需要部署到雲端。
+
+## 最終實作驗證紀錄
+
+| 項目 | 實測結果 | 證據 |
+|---|---|---|
+| S1 Agent 與 MCP | Gemini Live 模式成功呼叫工具 | [AI 執行結果](docs/evidence/live-demo.json) |
+| S1 安全控制 | 人工拒絕及同意皆正常 | [拒絕](docs/evidence/ticket-denied.json) / [同意](docs/evidence/ticket-approved.json) |
+| S2 RAG 評估 | 10 題來源命中率 100% | [評估報告](docs/evidence/eval-offline-components.md) |
+| S3 自我改進 | 聯合正確率由 80% 提升至 100% | [前後比較](docs/evidence/eval-offline-components.json) |
+| S4 Docker | 容器成功啟動及運作 | [Docker 截圖](docs/evidence/docker.png) |
+| S4 CI | GitHub Actions 通過 | [CI 截圖](docs/evidence/ci.png) |
+| S4 pytest | Docker 環境 8 項測試全數通過 | [測試紀錄](docs/evidence/docker-pytest.txt) |
+| S5 文件 | 個人分工、治理及 AI 使用說明 | [分工文件](CONTRIBUTIONS.md) / [治理說明](docs/GOVERNANCE.md) |
+
+評估結果來自 10 題合成測試資料，不代表真實詐騙案件的整體辨識準確率。本專案為個人期末專案，使用 ChatGPT 輔助開發。
+
